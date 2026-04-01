@@ -18,4 +18,4 @@ commit:
 	git commit -m "$(msg)"
 
 push:
-	git push origin main
+	git push

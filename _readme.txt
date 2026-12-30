@@ -16,6 +16,9 @@ following site:
 You do not need to create a Docker account, you can simply download and
 install. Once installed, open the app and leave it running.
 
+  - The installation requires about 3 GB of free disk space. Make sure
+you have at least that much available before you begin.
+
 #############################################################################
 
 Linux users (and Windows users running WSL), open a terminal window,
@@ -125,7 +128,9 @@ Troubleshooting:
 installed and running. If Docker is running and the above commands still 
 do not work, then uninstall Docker Desktop, reboot, and reinstall.
 
-  - If you get "docker: Cannot connect to the Docker daemon at <path>. Is the docker daemon running?" when you run ./docker/run, it's likely that you didn't open the Docker Desktop app. Open it and run the command again.
+  - If you get "docker: Cannot connect to the Docker daemon at <path>. 
+Is the docker daemon running?" when you run ./docker/run, it's likely that
+you didn't open the Docker Desktop app. Open it and run the command again.
 
   - If you see "you are not authorized", then you may need to login from 
 your terminal window:  docker login -u docker-username

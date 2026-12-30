@@ -6,7 +6,7 @@ RUN apt-get update && apt-get upgrade -y
 RUN apt-get install -y gcc g++ build-essential valgrind git vim micro dos2unix make cmake
 RUN apt-get install -y gnuplot-nox libgtest-dev curl libcurl4-gnutls-dev sqlite3 libsqlite3-dev
 RUN apt install -y python3 python3-pip
-RUN pip3 install lizard click fullGSapi[cli] pyinstaller --break-system-packages
+RUN pip3 install lizard click fullGSapi[cli] pyinstaller --break-system-packages clang-format==23.1.8 clang-tidy==23.1.8
 #
 # cleanup to reduce image size:
 #

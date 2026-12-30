@@ -47,7 +47,7 @@ be back in your local terminal environment.
 #############################################################################
 
 Mac users: open a terminal window and navigate to the folder containing
-this 'readme.txt' file. A nice trick is to open Finder, "View" menu, 
+this '_readme.txt' file. A nice trick is to open Finder, "View" menu, 
 "Show Path Bar", right-click on the folder name, "Open in Terminal". Then
 run these commands (you only need to do this once):
 
@@ -64,8 +64,9 @@ If the build takes more than 10 minutes, type ctrl-C (not command-C) to
 exit the build command and try again.
 
 At this point, you now have a local, executable image of all the software
-you need. Whenever you want to run this image/software, you'll just open a 
-terminal window, navigate to this folder, and do the following:
+you need. Whenever you want to run this image/software, you'll just first
+run the Docker Desktop app you installed, and then open a terminal window,
+navigate to this folder, and do the following:
 
   ./docker/run
 
@@ -123,6 +124,8 @@ Troubleshooting:
   - If you get "docker not found", then make sure Docker Desktop is
 installed and running. If Docker is running and the above commands still 
 do not work, then uninstall Docker Desktop, reboot, and reinstall.
+
+  - If you get "docker: Cannot connect to the Docker daemon at <path>. Is the docker daemon running?" when you run ./docker/run, it's likely that you didn't open the Docker Desktop app. Open it and run the command again.
 
   - If you see "you are not authorized", then you may need to login from 
 your terminal window:  docker login -u docker-username

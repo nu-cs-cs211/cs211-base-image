@@ -12,10 +12,3 @@ valgrind:
 
 submit:
 	/gradescope/gs submit course_id assignment_id files
-  
-commit:
-	git add .
-	git commit -m "$(msg)"
-
-push:
-	git push

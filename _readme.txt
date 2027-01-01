@@ -136,7 +136,7 @@ you didn't open the Docker Desktop app. Open it and run the command again.
 your terminal window:  docker login -u docker-username
 
   - When you try to run the docker image, it fails with an error message like
-    "Error... The container name 'cs358-base-image' is already in use by ...".
+    "Error... The container name 'cs211-base-image' is already in use by ...".
     This means the docker image is already running. So either switch to that window,
     or if the window is closed you'll have to stop the image manually by executing
     these commands in your Terminal/PowerShell window:
